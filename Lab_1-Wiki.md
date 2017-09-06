@@ -4,7 +4,7 @@ The Lab 1 mainly concentrates on the basics of the Python programming which incl
 
 ## Task 1:
 
-The Task 1 is to calculate the word frequency for each word in a file which contains at least two paragraphs. 
+The Task 1 is to calculate the word frequency for each word in a file which contains at least two paragraphs. The Text file that is used is: [Click to open the file](https://github.com/BhavyaTeja/Python-DeepLearning_CS5590/blob/master/Lab_1/TextFile.txt)
 
 Here is the Screenshot of the Code: 
 
