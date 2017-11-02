@@ -41,3 +41,5 @@ Training and Test Set Accuracy:
 ![](https://github.com/BhavyaTeja/Python-DeepLearning_CS5590/blob/master/DL_Lab_1/Documentation/Visualization/Train%20and%20Test%20Set%20Accuracy.png)
 
 By analyzing these two graphs we can say that the model performs better as we can observe there is a gradual decrease in loss over the generations and also the improvement in the accuracy of the model. 
+
+The Link to the Lab -1 Report is: [DL_Lab_1_Report](https://github.com/BhavyaTeja/Python-DeepLearning_CS5590/blob/master/DL_Lab_1/Documentation/DL_Lab1_Report.pdf)
