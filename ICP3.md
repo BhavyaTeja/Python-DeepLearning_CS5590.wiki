@@ -12,4 +12,4 @@ Screenshot for Learning Rate 2.0:
 
 ![](https://github.com/BhavyaTeja/Python-DeepLearning_CS5590/blob/master/ICP3/Screenshots/LearningRat2.0.png)
 
-Here we can observe that when we change the learning rate there is a change in the variance of the model. and also the change is very big. 
+Here we can observe that when we change the learning rate there is a change in the variance of the model. and also the distribution is uniform when the learning rate is 1.0 and it is exactly opposite for the other one. 
